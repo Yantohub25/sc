@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://pastefy.app/Sv71KkNM/raw"))()
+loadstring(game:HttpGet("https://pastefy.app/7Rjm2EnH/raw"))()
